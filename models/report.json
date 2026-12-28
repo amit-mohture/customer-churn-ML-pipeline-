@@ -1,0 +1,63 @@
+{
+  "winner": "gradient_boosting",
+  "cv": {
+    "logistic_regression": {
+      "cv_auc": 0.8296684151582356,
+      "cv_f1": 0.4937587081115911
+    },
+    "random_forest": {
+      "cv_auc": 0.9181862046579041,
+      "cv_f1": 0.8293647534237089
+    },
+    "gradient_boosting": {
+      "cv_auc": 0.9215376711204886,
+      "cv_f1": 0.8424295898344678
+    }
+  },
+  "test_auc": 0.929738521619234,
+  "test_f1": 0.833976833976834,
+  "features": [
+    "state",
+    "account_length",
+    "area_code",
+    "phone_number",
+    "international_plan",
+    "voice_mail_plan",
+    "number_vmail_messages",
+    "total_day_minutes",
+    "total_day_calls",
+    "total_day_charge",
+    "total_eve_minutes",
+    "total_eve_calls",
+    "total_eve_charge",
+    "total_night_minutes",
+    "total_night_calls",
+    "total_night_charge",
+    "total_intl_minutes",
+    "total_intl_calls",
+    "total_intl_charge",
+    "number_customer_service_calls"
+  ],
+  "numeric": [
+    "state",
+    "account_length",
+    "area_code",
+    "phone_number",
+    "international_plan",
+    "voice_mail_plan",
+    "number_vmail_messages",
+    "total_day_minutes",
+    "total_day_calls",
+    "total_day_charge",
+    "total_eve_minutes",
+    "total_eve_calls",
+    "total_eve_charge",
+    "total_night_minutes",
+    "total_night_calls",
+    "total_night_charge",
+    "total_intl_minutes",
+    "total_intl_calls",
+    "total_intl_charge",
+    "number_customer_service_calls"
+  ]
+}
